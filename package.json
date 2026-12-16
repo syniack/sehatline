@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"SehatLine — Urdu/English clinic appointment hotline on Twilio Conversation Relay","license":"MIT","main":"src/server.js","name":"sehatline","scripts":{"start":"node src/server.js","test":"node test/simulate-call.js"},"version":"0.1.0"}
